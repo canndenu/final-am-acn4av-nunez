@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/hirovia_bg"
+    android:padding="@dimen/screen_padding">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nueva tarea"
+            android:textSize="@dimen/title_size"
+            android:textStyle="bold"
+            android:textColor="@color/hirovia_text" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Elegí una acción simple para avanzar hoy."
+            android:textSize="@dimen/subtitle_size"
+            android:textColor="@color/hirovia_muted"
+            android:layout_marginTop="8dp" />
+
+        <EditText
+            android:id="@+id/inputTaskTitle"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Ej: estudiar 1 hora"
+            android:background="@drawable/bg_input"
+            android:layout_marginTop="28dp" />
+
+        <EditText
+            android:id="@+id/inputTaskPriority"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Prioridad: alta, media o baja"
+            android:background="@drawable/bg_input"
+            android:layout_marginTop="14dp" />
+
+        <Button
+            android:id="@+id/btnSaveTask"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:text="Guardar tarea"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button_primary"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

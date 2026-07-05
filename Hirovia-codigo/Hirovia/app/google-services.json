@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82759840739",
+    "project_id": "hiroviafinal",
+    "storage_bucket": "hiroviafinal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82759840739:android:e7ae5ef67746a39e5426d6",
+        "android_client_info": {
+          "package_name": "com.candela.hirovia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAm0Sahr7V08k1CiZCPQh0V8ZWYivFg8ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

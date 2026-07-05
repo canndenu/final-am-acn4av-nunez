@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hirovia_bg">#F6EFEA</color>
+    <color name="hirovia_nav_bg">#E8DCD2</color>
+    <color name="hirovia_card">#FFF8F5</color>
+    <color name="hirovia_card_alt">#E8DCD2</color>
+    <color name="hirovia_chip">#F5E8F1</color>
+    <color name="hirovia_primary">#C75F95</color>
+    <color name="hirovia_primary_dark">#8E4671</color>
+    <color name="hirovia_lilac">#B987D6</color>
+    <color name="hirovia_text">#352C37</color>
+    <color name="hirovia_muted">#8D7C85</color>
+    <color name="hirovia_hint">#BBAAB4</color>
+    <color name="hirovia_border">#E8D7E1</color>
+    <color name="hirovia_pink_soft">#FFE1EE</color>
+    <color name="hirovia_lilac_soft">#EFE3FF</color>
+    <color name="hirovia_green_soft">#DFF8E9</color>
+    <color name="hirovia_yellow_soft">#FFF3BD</color>
+    <color name="hirovia_blue_soft">#E5F4FF</color>
+    <color name="white">#FFFFFF</color>
+</resources>

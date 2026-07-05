@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Hirovia" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/hirovia_bg</item>
+        <item name="android:navigationBarColor">@color/hirovia_bg</item>
+        <item name="colorPrimary">@color/hirovia_primary</item>
+        <item name="colorPrimaryVariant">@color/hirovia_primary_dark</item>
+        <item name="colorAccent">@color/hirovia_primary</item>
+    </style>
+</resources>
